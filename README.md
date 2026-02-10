@@ -25,3 +25,8 @@ Designed with **scalability, fault tolerance, and clean data pipelines** in mind
   - Exportable high-priority jobs
 - 🛡️ **Fail-safe design**
   - Pipeline never breaks if a source fails
+
+
+
+
+**Run aggregator file first and then the dashboard file!**
